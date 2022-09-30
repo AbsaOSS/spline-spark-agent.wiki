@@ -1,3 +1,4 @@
+```
 SparkSession
   |
 SparkContext
@@ -43,3 +44,4 @@ org.apache.hadoop.util.ShutdownHookManager
 org.apache.spark.util.ShutdownHookManager
 hookTask Thread-1
 SparkContext.stop()
+```
